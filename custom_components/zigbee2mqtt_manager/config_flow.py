@@ -1,4 +1,4 @@
-# SHA256 (Inhalt ab Zeile 2, d.h. dieser Datei ohne diese erste Zeile): b74f74529e19f0a262440795ffdcddae5abbe82fb379dfbc42ddbb9c3dc1c6d9
+# SHA256 (Inhalt ab Zeile 2, d.h. dieser Datei ohne diese erste Zeile): 32d2f6427cfe8336b0ff1c418c5a094944bdfcb81c3301880be8894524bd15d7
 """Config Flow für Zigbee2MQTT Manager."""
 
 from __future__ import annotations
@@ -33,7 +33,6 @@ from .const import (
     CONF_BROKER_TLS,
     CONF_BROKER_USERNAME,
     CONF_CRITICAL_BATTERY,
-    CONF_EXPERIMENTAL,
     CONF_FIRE_EVENTS,
     CONF_LOW_BATTERY,
     CONF_NETWORK_URL,
@@ -46,7 +45,6 @@ from .const import (
     DEFAULT_BASE_TOPIC,
     DEFAULT_BROKER_PORT,
     DEFAULT_CRITICAL_BATTERY,
-    DEFAULT_EXPERIMENTAL,
     DEFAULT_FIRE_EVENTS,
     DEFAULT_LOW_BATTERY,
     DEFAULT_PROBLEM_STALE,
@@ -67,6 +65,13 @@ from .notification_bridge import OPT_ENABLED as NC_OPT_ENABLED
 from .notification_bridge import OPT_TYPES as NC_OPT_TYPES
 
 
+
+
+# Abo- und Unterstützen-Hinweis im Einrichtungs- und Optionsdialog (Regel 0.13); URLs nicht in den Übersetzungen
+_SUPPORT_PLACEHOLDERS = {
+    "youtube_url": "https://www.youtube.com/@meinesmartewelt?sub_confirmation=1",
+    "support_url": "https://meinesmartewelt.de/linktree",
+}
 
 def _slider(minimum: int, maximum: int, unit: str) -> NumberSelector:
     """Schieberegler MIT Eingabefeld daneben (Zahl direkt tippen); der Wert kommt als Zahl zurück."""
@@ -222,6 +227,7 @@ class Z2MManagerConfigFlow(ConfigFlow, domain=DOMAIN):
                 }
             ),
             errors=errors,
+            description_placeholders=_SUPPORT_PLACEHOLDERS,
         )
 
     async def async_step_reconfigure(
@@ -348,6 +354,8 @@ class Z2MManagerOptionsFlow(OptionsFlow):
                 "base_topic": getattr(manager, "base_topic", None)
                 or self.config_entry.data.get(CONF_BASE_TOPIC, ""),
                 "update_info": update_info,
+                "feedback_url": "https://feedback.meinesmartewelt.de/",
+                **_SUPPORT_PLACEHOLDERS,
             },
             data_schema=vol.Schema(
                 {
@@ -404,11 +412,6 @@ class Z2MManagerOptionsFlow(OptionsFlow):
                         NC_OPT_TYPES,
                         default=[t for t in NC_TYPE_IDS if nc_chosen.get(t, True)],
                     ): cv.multi_select(nc_type_labels(str(self.hass.config.language))),
-                    # Experimentelle (ungeprüfte) Funktionen: Hauptschalter, Standard aus
-                    vol.Required(
-                        CONF_EXPERIMENTAL,
-                        default=opts.get(CONF_EXPERIMENTAL, DEFAULT_EXPERIMENTAL),
-                    ): bool,
                 }
             ),
             errors=errors,

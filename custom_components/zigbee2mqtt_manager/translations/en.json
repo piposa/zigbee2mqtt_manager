@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Zigbee2MQTT Manager",
-        "description": "Connects the manager to your Zigbee2MQTT instance, by default through Home Assistant's MQTT integration. Optional: a different MQTT broker (fields below).",
+        "description": "Connects the manager to your Zigbee2MQTT instance, by default through Home Assistant's MQTT integration. Optional: a different MQTT broker (fields below).\n\nLike the integration? [Subscribe on YouTube]({youtube_url}) · [Support]({support_url}) – every feature works without it.",
         "data": {
           "base_topic": "Base topic",
           "low_battery_threshold": "Threshold for “low battery” (%)",
@@ -15,7 +15,7 @@
         },
         "data_description": {
           "base_topic": "Matches `mqtt.base_topic` in the Zigbee2MQTT configuration (default: zigbee2mqtt).",
-          "broker_host": "Leave empty if Zigbee2MQTT uses the MQTT broker of Home Assistant. Otherwise enter the broker's address, e.g. a second site reached over VPN. Experimental, only lightly tested."
+          "broker_host": "Leave empty if Zigbee2MQTT uses the MQTT broker of Home Assistant. Otherwise enter the broker's address, e.g. a second site reached over VPN."
         }
       },
       "reconfigure": {
@@ -30,7 +30,7 @@
         },
         "data_description": {
           "base_topic": "Must match `mqtt.base_topic` in Zigbee2MQTT.",
-          "broker_host": "Leave empty if Zigbee2MQTT uses the MQTT broker of Home Assistant. Otherwise enter the broker's address, e.g. a second site reached over VPN. Experimental, only lightly tested."
+          "broker_host": "Leave empty if Zigbee2MQTT uses the MQTT broker of Home Assistant. Otherwise enter the broker's address, e.g. a second site reached over VPN."
         }
       }
     },
@@ -49,7 +49,7 @@
     "step": {
       "init": {
         "title": "Zigbee2MQTT Manager – settings",
-        "description": "Installed version: **{version}**\n\nBase topic of this instance: **{base_topic}**\n\n{update_info}",
+        "description": "Installed version: **{version}**\n\nBase topic of this instance: **{base_topic}**\n\n{update_info}\n\nFeedback and wishes: {feedback_url}\n\nLike the integration? [Subscribe on YouTube]({youtube_url}) · [Support]({support_url}) – every feature works without it.",
         "data": {
           "low_battery_threshold": "Threshold for “low battery” (%)",
           "critical_battery_threshold": "Threshold for “critical battery” (%)",
@@ -62,8 +62,7 @@
           "problem_include_stale": "“Not heard from” counts as a problem",
           "sidebar_panel": "Sidebar entry",
           "sidebar_title": "Sidebar name",
-          "network_url": "Network map address (optional)",
-          "experimental_enabled": "Show experimental features"
+          "network_url": "Network map address (optional)"
         },
         "data_description": {
           "critical_battery_threshold": "Must be less than or equal to the “low battery” threshold.",
@@ -76,8 +75,7 @@
           "problem_include_stale": "The “Problem” sensor also turns on when a device has been silent longer than the set time. Be careful with devices that rarely send.",
           "sidebar_panel": "Shows the card as its own page in the sidebar (administrators only), so no dashboard has to be built.",
           "sidebar_title": "Label of the sidebar entry (default: “Zigbee2MQTT Manager”). Handy if the Z2M app with the same icon is also listed there. Takes effect immediately.",
-          "network_url": "Where the “Network” button leads, e.g. the network map of your Zigbee2MQTT interface (http://… or a path like /hassio/ingress/…). Leave empty to use the address from the Z2M configuration or the Zigbee2MQTT sidebar app.",
-          "experimental_enabled": "Unlocks untested features (editing numeric values, multi-column device list). Off by default. Each feature is then switched on separately in the card under Settings → Experimental, and the card needs “Show experimental features” turned on."
+          "network_url": "Where the “Network” button leads, e.g. the network map of your Zigbee2MQTT interface (http://… or a path like /hassio/ingress/…). Leave empty to use the address from the Z2M configuration or the Zigbee2MQTT sidebar app."
         }
       }
     },

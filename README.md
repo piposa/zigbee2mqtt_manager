@@ -1,5 +1,12 @@
-| 🇩🇪<br>**Deutsch** | [🇬🇧<br>**English**](README.en.md) | [🇳🇱<br>**Nederlands**](README.nl.md) | [🇫🇷<br>**Français**](README.fr.md) | [🇪🇸<br>**Español**](README.es.md) | [🇮🇹<br>**Italiano**](README.it.md) | [🇷🇸<br>**Српски**](README.sr.md) |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| 🇩🇪<br>**Deutsch** | [🇬🇧<br>**English**](README.en.md) | [🇳🇱<br>**Nederlands**](README.nl.md) | [🇫🇷<br>**Français**](README.fr.md) | [🇪🇸<br>**Español**](README.es.md) | [🇮🇹<br>**Italiano**](README.it.md) | [🇷🇸<br>**Српски**](README.sr.md) | [🇷🇴<br>**Română**](README.ro.md) |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+
+[![YouTube abonnieren](https://img.shields.io/badge/YouTube-Abonnieren-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@meinesmartewelt?sub_confirmation=1)
+[![Facebook](https://img.shields.io/badge/Facebook-Folgen-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/meinesmartewelt)
+[![Instagram](https://img.shields.io/badge/Instagram-Folgen-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/meinesmartewelt)
+[![TikTok](https://img.shields.io/badge/TikTok-Folgen-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@meinesmartewelt)
+[![Blog](https://img.shields.io/badge/Blog-Lesen-3b6642)](https://meinesmartewelt.de)
+[![Unterstützen](https://img.shields.io/badge/Unterst%C3%BCtzen-Linktree-ed8c2a)](https://meinesmartewelt.de/linktree)
 
 ![Zigbee2MQTT Manager – Banner](docs/images/zigbee2mqtt_manager.webp)
 
@@ -16,6 +23,11 @@ Zigbee2MQTT verwalten, ohne Home Assistant zu verlassen: Geräte, Batterien, Fir
 ## Inhalt
 
 - [Funktionsumfang](#funktionsumfang)
+- [Neu in 1.6.2](#neu-in-162)
+- [Neu in 1.6.1](#neu-in-161)
+- [Neu in 1.6.0](#neu-in-160)
+- [Neu in 1.5.1](#neu-in-151)
+- [Neu in 1.5.0](#neu-in-150)
 - [Neu in 1.4.0](#neu-in-140)
 - [Neu in 1.3.0](#neu-in-130)
 - [Neu in 1.2.1](#neu-in-121)
@@ -49,7 +61,7 @@ Die Karte hat sieben Kategorien in einer Symbolleiste (unter ca. 480 px Kartenbr
 | **Gruppen** | Anlegen, umbenennen, löschen; Mitglieder hinzufügen und entfernen |
 | **Bindings** | Übersicht aller Geräte-Verknüpfungen; Lösen; Neu verknüpfen im Geräte-Popup |
 | **Netzwerk** | **Netzwerkkarte** aus den Nachbartabellen der Router: oben Coordinator, Router und Endgeräte als Wolken, darunter je Router ein Akkordeon mit seinen Verbindungen; Knopf zur Zigbee2MQTT-Oberfläche |
-| **Bridge** (Zahnrad) | **App- und Zigbee2MQTT-Version** (automatischer Update-Check, farbiger Release-Link und persistente HA-Benachrichtigung), Status, Koordinator, Pairing, Bridge-Optionen, Neustart, Ereignisprotokoll, **Notification Center** |
+| **Einstellungen** (Zahnrad) | **App- und Zigbee2MQTT-Version** (automatischer Update-Check, farbiger Release-Link und persistente HA-Benachrichtigung), Status, Koordinator, Pairing, Bridge-Optionen, Neustart, Ereignisprotokoll, **Notification Center** |
 
 **Geräte-Popup** (Tipp auf eine Zeile) mit Akkordeon-Abschnitten: Informationen · **Funktionen (Expose)** · **Entitäten (für Automationen)** · Umbenennen (mit Liste der betroffenen HA-Entitäten) · Geräteoptionen (Formular aus dem Z2M-Optionsschema) · Firmware · Bindings · Gruppen · Entfernen.
 
@@ -74,6 +86,44 @@ Weitere Punkte:
 - **Zoom:** `zoom` skaliert die ganze Karte.
 - **Sprachen:** Deutsch, Englisch, Niederländisch, Französisch und Spanisch (nach Home-Assistant-Sprache).
 - **Diagnose-Download** mit anonymisierten Namen und IEEE-Adressen.
+
+## Neu in 1.6.2
+
+- **Alle Funktionen sind jetzt geprüft:** Kategorien ausblenden, Notification Center und externer MQTT-Broker (Rückmeldungen „funktioniert“ aus der Karte). Badges, Haken und Kreuz entfallen, die Funktionen bleiben. Neue Funktionen werden wieder als experimentell gekennzeichnet.
+- **Mehrspaltige Geräteliste abschaltbar (Wunsch aus den Rückmeldungen):** Unter **Einstellungen → Kategorien** wählst du jetzt die **Spalten der Geräteliste** (Wie im Karteneditor, Automatisch, 1 bis 4). „1“ schaltet die Spalten ab. Das gilt für diesen Browser und auch im Seitenleisten-Eintrag, der bisher immer „Automatisch“ nutzte.
+- **Meine smarte Welt:** Unter **Einstellungen** gibt es zusätzlich „Unterstützen“ (Linktree), der YouTube-Link führt direkt zum Abo. Einrichtungs- und Optionsdialog zeigen einen kurzen Hinweis darauf. Alle Funktionen bleiben ohne Abo oder Spende nutzbar.
+
+## Neu in 1.6.1
+
+- **Fünf Funktionen sind jetzt geprüft:** Zahlenwerte setzen, eigene Gerätebilder, mehrspaltige Geräteliste, Statistik, Netzwerkbaum (Rückmeldungen „funktioniert“ aus der Karte). **Experimentell bleiben:** Kategorien ausblenden, Notification Center, externer MQTT-Broker.
+- **Hinweis nach Rückmeldung ausblenden (Issue #32):** Bei experimentellen Funktionen verschwindet das Badge nach deiner Rückmeldung, je Home-Assistant-Benutzer und Version. Unter **Einstellungen** bleiben sie aufgelistet. Der Merker liegt in den Benutzerdaten von Home Assistant.
+
+## Neu in 1.6.0
+
+- **Experimentelles ist immer sichtbar und aktiv.** Der Hauptschalter in den Optionen, `show_experimental` und die Schalter je Funktion entfallen. Alte gespeicherte Werte werden ignoriert. Das ersetzt die Beschreibung unter „Neu in 1.4.0“.
+- **Badge „Experimentell“** mit Haken (funktioniert) und Kreuz (Fehler); alle experimentellen Funktionen stehen als Liste unter **Einstellungen** und in [EXPERIMENTELL.md](EXPERIMENTELL.md).
+- Der Reiter **Bridge** heißt jetzt **Einstellungen**, mit Rückmeldung, Wunsch, Kategorien und „Meine smarte Welt“.
+- **Statistik** ist ein normaler Reiter (`show_statistics`). Die Geräteliste ist auf breiten Karten mehrspaltig (`list_columns: 1` schaltet das ab).
+- **Zahlenwerte setzen** fragt jetzt vor dem Senden nach.
+
+## Neu in 1.5.1
+
+- **Statistik, Online/Offline (Fehlerbericht):** Meldet Zigbee2MQTT keine Verfügbarkeit, zeigte der Reiter „0 Online, 0 Offline“, und die Geräte standen nur unten im Balken „unbekannt“. Jetzt gibt es eine Kachel **Unbekannt** und, solange kein Gerät Online oder Offline meldet, einen Hinweis, `availability: true` in Zigbee2MQTT zu aktivieren.
+- **Foto aufnehmen auf Android (Fehlerbericht):** Der Knopf öffnete denselben Datei-Dialog wie „Hochladen“. Jetzt öffnet sich auch auf Smartphone und Tablet zuerst die **eigene Kameraansicht** (nur mit HTTPS). Ohne HTTPS oder ohne Kamerazugriff fällt die Karte auf die Kamera-App des Geräts über das Dateifeld zurück. Wird die Kamera ausdrücklich verweigert, erscheint ein Hinweis.
+- **Funktionen (Expose) im Popup (Fehlerbericht):** Der zweite Scrollbalken ist weg (die Liste scrollt nicht mehr für sich), und bei Zahlenfeldern steht die Beschriftung jetzt **über** dem Regler. Vorher wurde sie neben dem Regler zusammengequetscht (zum Beispiel „ti  mer“ statt `timer`).
+- Vollständig abwärtskompatibel; neu ist nur ein Übersetzungsschlüssel der Karte (`st_avail_hint`).
+
+## Neu in 1.5.0
+
+> **Teststand:** Backend (Netzwerkaufbau, Statistik, Bildprüfung) mit Testprogrammen; Karte in Chrome (Headless) mit simulierten Daten: alle Reiter, Regler und Direkteingabe (auch negative Werte), Statistik, Bild hochladen (große JPEG- und PNG-Datei, Skalierung auf höchstens 640 Pixel), Foto mit einer simulierten Kamera, Bild entfernen, alle neun Sprachvarianten, ohne JavaScript-Fehler. **Nicht** an echter Hardware, nicht in einer laufenden Home-Assistant-Installation, nicht mit einer echten Kamera und nicht in der Companion-App.
+
+- **Netzwerkkarte folgt den gemeldeten Eltern-Knoten (Issue #31):** Der Router-Baum wird jetzt aus der Beziehung `relationship` der Nachbartabellen gebaut (0 = Eltern-Knoten); die LQI-Näherung dient nur noch als Ausweichlösung für Router ohne gemeldeten Eltern-Knoten. Zyklen werden aufgelöst. Im Router-Akkordeon unter der Karte steht, woher der Eltern-Knoten stammt (gemeldet oder geschätzt) und, falls abweichend, der günstigste Weg. **Das ersetzt das bisherige Verhalten ohne Schalter.**
+- **Zahlenwerte mit Regler und Direkteingabe, auch negativ (Issue #26, weiter experimentell `expose_numeric_edit`):** Schreibbare Zahlen haben einen Regler und ein Eingabefeld, die sich gegenseitig nachführen. Negative Werte sind möglich (zum Beispiel Offset oder Kalibrierung), auch in den Geräteoptionen. Ohne Grenzen von Zigbee2MQTT bleibt das Feld frei, der Regler nutzt einen weichen Bereich.
+- **Statistik (neu, experimentell `statistics_tab`):** Eigener Reiter mit Kacheln und Balken: Gerätearten, Stromversorgung, Hersteller und Modelle, Signalqualität (gut/mittel/schwach), Batterie, zuletzt gesehen, Firmware-Stand und Netzdaten. Die Auswertung läuft im Backend.
+- **Eigene Gerätebilder (neu, experimentell `device_images`):** Im Popup unter **Bild** ein Foto **hochladen** oder mit der **Kamera aufnehmen**. Das Bild wird vor dem Hochladen im Browser verkleinert (höchstens 640 Pixel, Vorschau 160 Pixel); das Backend prüft Format und Größe erneut. Das eigene Bild ersetzt in Liste und Popup das Standardbild. Auf dem Smartphone öffnet sich die Kamera-App, am Desktop eine Kameraansicht (nur mit HTTPS).
+- **Logo als Symbol:** Das Logo steht in Home Assistant als Symbol `zmm:logo` zur Verfügung (zum Beispiel in Kacheln und Schaltflächen). Ein Symbol mit dem Präfix `mdi:` lässt sich von einer Integration nicht ergänzen; deshalb ein eigener Symbolsatz.
+- **Serbisch in der Karte (Dank an Brano, PR #29)** und **rumänische README (Dank an den Autor von PR #30)** übernommen.
+- **Version 1.4.0 → 1.5.0 vollständig abwärtskompatibel:** Es wurde nichts entfernt oder umbenannt; neu sind die Aktionen `set_image` und `remove_image`, der WebSocket-Befehl `zigbee2mqtt_manager/images`, die experimentellen Funktionen `device_images` und `statistics_tab` sowie das Symbol `zmm:logo`.
 
 ## Neu in 1.4.0
 
@@ -143,7 +193,7 @@ Manuell: Ordner `custom_components/zigbee2mqtt_manager` nach `<config>/custom_co
 
 **Schnellzugriff (seit 1.2.0):** [Repository in HACS hinzufügen](https://my.home-assistant.io/redirect/hacs_repository/?owner=piposa&repository=zigbee2mqtt_manager&category=integration) · [Integration einrichten](https://my.home-assistant.io/redirect/config_flow_start/?domain=zigbee2mqtt_manager). Nach der Einrichtung erscheint in Home Assistant einmalig ein Hinweis, und die Integration legt in der Seitenleiste den Eintrag **Zigbee2MQTT** an (Home-Assistant-Panel, nur für Administratoren), der die Karte als ganze Seite zeigt – ohne dass du ein Dashboard bauen musst. Abschaltbar unter **Konfigurieren → Eintrag in der Seitenleiste**. Ein echtes Lovelace-Dashboard kann eine Integration nicht selbst anlegen (Home Assistant bietet dafür keine öffentliche Schnittstelle); eine fertige Vorlage liegt in `examples/dashboard-zigbee.yaml`.
 
-**Dieses Fork-Dashboard:** [`examples/z2m-manger-dashboard.json`](examples/z2m-manger-dashboard.json) enthält die exportierte Konfiguration von „Z2M Manger“ mit Übersicht und Geräteansicht. Bei Verwendung auf einer anderen HA-Instanz die Entity-IDs und das Base-Topic prüfen. Ein HACS-Update ändert das bereits in Home Assistant gespeicherte Dashboard nicht.
+**Dieses Fork-Dashboard:** [`examples/z2m-manger-dashboard.json`](examples/z2m-manger-dashboard.json) enthält die exportierte Konfiguration von „Z2M Manger“. Das in Home Assistant gespeicherte Dashboard bleibt bei Integrationsupdates erhalten. Bei Verwendung auf einer anderen HA-Instanz Entity-IDs und Base-Topic prüfen.
 
 ## Die Karte
 
@@ -302,7 +352,7 @@ Datenschutz: Die Meldungen enthalten Gerätenamen und Batteriestand und bleiben 
 
 ## Einstellungen der Integration
 
-Unter **Konfigurieren** (mit Anzeige der installierten Version): Schwelle „Batterie niedrig“, Schwelle „Batterie kritisch“ (muss kleiner oder gleich sein) Ereignisse an/aus, Meldungen ans Notification Center an/aus und die Auswahl der Meldungsarten. Über **Neu konfigurieren** lässt sich das Base-Topic ändern. Seit 1.2.0 zusätzlich: „Lange nichts gehört nach … Stunden“ (0 = aus), „Firmware-Updates lösen die Störung aus“ und „Lange nichts gehört löst die Störung aus“. Außerdem: „Eintrag in der Seitenleiste“ (Standard: an). Neu in 1.3.0: optional **Externer MQTT-Broker** (Adresse, Port, Benutzername, Passwort, TLS; experimentell). Neu in 1.3.0: **„Verloren“ nach (Tagen)** (Standard 7, 0 = aus). Die Zahlenfelder (Batterie, Stunden, Tage) haben einen Regler mit Eingabefeld.
+Unter **Konfigurieren** (mit Anzeige der installierten Version): Schwelle „Batterie niedrig“, Schwelle „Batterie kritisch“ (muss kleiner oder gleich sein) Ereignisse an/aus, Meldungen ans Notification Center an/aus und die Auswahl der Meldungsarten. Über **Neu konfigurieren** lässt sich das Base-Topic ändern. Seit 1.2.0 zusätzlich: „Lange nichts gehört nach … Stunden“ (0 = aus), „Firmware-Updates lösen die Störung aus“ und „Lange nichts gehört löst die Störung aus“. Außerdem: „Eintrag in der Seitenleiste“ (Standard: an). Neu in 1.3.0: optional **Externer MQTT-Broker** (Adresse, Port, Benutzername, Passwort, TLS; seit 1.6.2 geprüft). Neu in 1.3.0: **„Verloren“ nach (Tagen)** (Standard 7, 0 = aus). Die Zahlenfelder (Batterie, Stunden, Tage) haben einen Regler mit Eingabefeld.
 
 ## Sicherheit
 
@@ -324,6 +374,8 @@ Alle schreibenden Aktionen (Umbenennen, Optionen, Schalten von Funktionen, Entfe
 - **Neu in 1.2.1, Teststand:** Netzwerk-Knopf, Entitäts- und Geräte-Links, ausgegraute fehlende Geräte und der Namens-Optionsdialog sind gegen simulierte Daten geprüft, **nicht an echter Hardware oder einer echten Home-Assistant-Installation**. Die serbische Karte ist nur teilweise übersetzt.
 - **Teststand 1.3.0:** Geprüft wurden die Aufbereitung der Netzwerkkarte (Auswertung von Knoten und Verbindungen, Baumaufbau, defekte Antworten) mit einem Testprogramm und die Karte in einem Headless-Browser (Chromium) mit simulierten Daten (10 Router, 40 Endgeräte, Router ohne Verbindung): alle Reiter, das Geräte-Popup mit dem Schalter, Akkordeons, Zwei-Klick-Bestätigung, Ladezustand und Nur-lesen-Modus in allen sieben Sprachen. **Nicht geprüft:** an echter Hardware und mit der echten Antwort von Zigbee2MQTT (Format, Dauer, Belastung des Netzes), mit sehr großen Netzen, in der iOS-/Android-Companion-App. Der Python-Teil (Abfrage der Netzwerkkarte, Speicherung, Offline ignorieren, Einrichtung, **externer Broker**, **Z2M-Update-Prüfung**) wurde nur mit `py_compile` und `pyflakes` auf Syntaxfehler und unbekannte Namen geprüft und **nicht in Home Assistant ausgeführt**; ebenso der Notification-Center-Teil des Schalters. Die Netzwerkzeichnung ist eine Näherung der echten Routen. Die serbische Karte ist nur teilweise übersetzt. Außerdem geprüft: Titel-Symbol (an/aus, kaputte Bilddatei, leerer oder ausgeschalteter Titel, Titel mit Sonderzeichen) und der Karteneditor in allen Sprachen wurden im Headless-Browser geprüft; die Seite des Editors in einer echten Home-Assistant-Installation (echtes `ha-form`) ist **nicht** geprüft. Außerdem im Headless-Browser mit simulierten Daten geprüft: Ziehen der Netzwerkkarte mit der Maus (waagerecht und senkrecht, Klick nach dem Ziehen unterdrückt, normaler Klick öffnet das Popup), Beschreibung in Liste und Popup (auch mit einem alten `show_comment: false` in der Konfiguration), Karteneditor und alle Reiter in allen acht Sprachvarianten. **Nicht geprüft:** der Options-Dialog mit Regler und Eingabefeld in Home Assistant, das Ziehen auf echten Geräten und mit Touch, und das Lesen der Beschreibung aus `bridge/devices` gegen ein echtes Zigbee2MQTT.
 - **Teststand 1.3.1:** Das Springen der Liste ließ sich in Chromium nur nachstellen, indem `focus()` wie in Firefox/Safari zum Scrollen gebracht wurde (1.3.0 sprang, 1.3.1 nicht). In Firefox, Safari, der Companion-App und an einer echten Home-Assistant-Installation mit 97 Geräten ist es **nicht geprüft**. Rückmeldung ausdrücklich erwünscht (bitte Browser bzw. App angeben).
+- **Teststand 1.5.1:** Statistik-Hinweis, Kameraablauf (eigene Ansicht auf einem simulierten Touch-Gerät, Rückfall auf das Dateifeld) und Expose-Darstellung im Headless-Browser geprüft. **Nicht** auf einem echten Android-Gerät, nicht in der Companion-App (dort hängt die Kamera von der Erlaubnis der App ab).
+- **Teststand 1.5.0:** siehe oben unter „Neu in 1.5.0“. **Nicht geprüft:** echte Hardware, die echte Kamera (Rechte, Hoch-/Querformat), Firefox, Safari, Companion-App, die Netzwerkkarte mit den echten Daten aus Issue #31. **Serbisch in der Karte** und die **rumänische README** sind nicht von Muttersprachlern geprüft; `sr-Latn` entsteht automatisch aus `sr`.
 - **Teststand 1.4.0:** Backend (Zahlenprüfung, Hauptschalter, Schalter je Funktion, Stillhalten bei „aus“) mit 50 Testfällen in einer echten Home-Assistant-Testumgebung; Karte in Chrome (Headless) mit vom Backend erzeugten Daten: alle sieben Reiter, Popup, alle neun Sprachvarianten, Spaltenzahl bei sieben Breiten, Zahlenfeld (ungültig, gültig, Enter, Kommazahl), Editor, ohne JavaScript-Fehler. **Nicht geprüft:** echte Hardware (Annahme der Zahlenwerte durch Zigbee2MQTT), laufende Home-Assistant-Installation (Optionsdialog mit neuem Schalter, echtes `ha-form` im Editor), Firefox, Safari, Companion-App. **Italienisch und Serbisch** (Karte, Integration, Notification Center) sind **nicht von Muttersprachlern geprüft**; die italienische README ist gekürzt, eine rumänische README fehlt weiterhin. Das Notification Center wurde nicht gegen ein echtes Notification Center getestet. Die Datei `frontend/zigbee2mqtt-manager-card.js` ist ein Überbleibsel von Version 0.0.1 und wird nicht geladen.
 
 ## Fehlerbehebung
@@ -346,9 +398,15 @@ Alle schreibenden Aktionen (Umbenennen, Optionen, Schalten von Funktionen, Entfe
 
 | Version | Änderungen |
 |---|---|
-| **1.4.1 (Fork)** | Vollständiger Merge von Upstream 1.4.0; Versionsnummer für HACS und Karte angehoben. Dashboard-Vorlage und Fork-HACS-Links bleiben erhalten. |
+| **1.6.3 (Fork)** | Upstream 1.6.2 vollständig übernommen; Fork-Version für Marketplace. Integrationsfunktionen entsprechen Upstream, Dashboard-Vorlage und Fork-Links bleiben erhalten. |
+| **1.6.2** | Alle Funktionen geprüft; Spalten der Geräteliste unter „Einstellungen“ wählbar, auch im Seitenleisten-Eintrag (Wunsch aus den Rückmeldungen). |
+| **1.6.1** | Fünf Funktionen geprüft, drei weiter experimentell; Badge verschwindet nach Rückmeldung (Issue #32). |
+| **1.6.0** | Experimentelle Funktionen immer sichtbar, Haken und Kreuz zur Rückmeldung, Reiter „Einstellungen“, `show_statistics`, Bestätigung beim Setzen von Zahlenwerten. |
+| **1.5.1** | Behoben: Statistik zeigt **Unbekannt** und einen Hinweis zur Verfügbarkeit statt nur „0 Online, 0 Offline“; **Foto aufnehmen** öffnet auf Android die Kameraansicht; **Funktionen (Expose)** ohne zweiten Scrollbalken und mit lesbarer Beschriftung bei Zahlenfeldern. |
+| **1.5.0** | Behoben: **Netzwerkkarte** folgt den gemeldeten Eltern-Knoten (Issue #31). Zahlenwerte mit **Regler und Direkteingabe**, auch negativ (Issue #26). Neu (experimentell): **Statistik**-Reiter, **eigene Gerätebilder** (Upload oder Kamera). Neu: Symbol **`zmm:logo`**. Übernommen: Serbisch in der Karte (PR #29), rumänische README (PR #30). |
+| **1.4.1 (Fork)** | Vollständiger Merge von Upstream 1.4.0; Fork-Version für Marketplace. |
 | **1.4.0** | Neu (experimentell, standardmäßig aus): **Zahlenwerte** schreibbarer Funktionen im Popup setzen (Issue #26) und **Geräteliste in mehreren Spalten** (Issue #24), schaltbar über Hauptschalter, Kartenschlüssel `show_experimental` und Schalter je Funktion (siehe `EXPERIMENTELL.md`). Neu: Sprache **Italienisch** (PR #25, Salvatore Scalzi), **Serbisch** im Notification Center (PR #28, Brano). |
-| **1.3.2 (Fork)** | Vollständiger Merge des Upstream-Stands 1.3.1. Der Integrationscode entsprach Upstream; die früheren lokalen Offline- und Scroll-Änderungen waren nicht separat enthalten. |
+| **1.3.2 (Fork)** | Vollständiger Merge von Upstream 1.3.1; frühere lokale Offline- und Scroll-Änderungen sind nicht mehr separat enthalten. |
 | **1.3.1** | Behoben: Die **Geräteliste sprang beim Scrollen immer wieder nach oben** (bei 97 Geräten kaum bedienbar). Vermutete Ursache: Beim Neuzeichnen gab die Karte dem zuletzt benutzten Feld (Suche, Sortierung, Gruppieren, Filter) den Fokus mit `focus()` zurück; Firefox, Safari und die Companion-App scrollen dabei das Feld ins Bild, also nach oben. Jetzt bleibt ein noch fokussiertes Feld unangetastet, ein ersetztes bekommt den Fokus ohne Scrollen zurück, und die Karte stellt die Scrollposition nach jedem Neuzeichnen wieder her. |
 | **1.3.0** | Neu: **Netzwerkkarte** in der Kategorie Netzwerk (Coordinator, Router und Endgeräte-Wolken als Zeichnung, darunter je Router ein Akkordeon mit den Verbindungen; Abfrage per „Netz neu einlesen“), mit **Zoom** (Zoombalken, Zwei-Finger-Geste, Strg + Mausrad) und **Verschieben mit gedrückter Maustaste** in alle Richtungen. Neu: **Beschreibung** aus Zigbee2MQTT in der Geräteliste und oben im Geräte-Popup (Issue #16; Karteneinstellung jetzt `show_description`, der Herstellertext heißt **Produktbeschreibung**). Neu: **Zahlenfelder im Options-Dialog mit Eingabefeld neben dem Regler** (Issue #17); `max_rows` und `zoom` im Karteneditor als Eingabefeld. Neu: **verlorene Geräte** (seit Tagen keine Nachricht) gelten als offline, Einstellung „Verloren“ nach (Tagen). Neu: **Offline-Status ignorieren** je Gerät (Issue #15). Neu: optionaler **externer MQTT-Broker** (Issue #14, experimentell). Neu: **Zigbee2MQTT-Update-Prüfung mit Hinweis und Benachrichtigung** (PR #18, @seebaer1976). Neu: **Symbol der Integration neben dem Kartentitel** (`show_title_icon`). Neu: **Karteneditor mehrsprachig** (Issue #22). Neu: Sprache **Rumänisch** (PR #21, Dank an @robex2005). Die Issues #12 und #13 waren schon mit 1.2.2 behoben. |
 | **1.2.2** | Neu: eigene Kategorie **Netzwerk** in der Kartenleiste (mit Hinweis, wie die Adresse der Netzwerkkarte einzutragen ist, `show_network`). Behoben: Bei Home-Assistant-Sprache **Serbisch (lateinisch, `sr-Latn`)** zeigten Karte, Willkommensmeldung und Versionshinweis Kyrillisch, weil nur der Sprachteil „sr“ ausgewertet wurde; es gibt jetzt einen lateinischen Textblock. |
@@ -365,19 +423,27 @@ Jede `.py`-, `.js`- und `.yaml`-Datei trägt in der ersten Zeile einen SHA-256-H
 
 | Datei | SHA-256 |
 |---|---|
-| `custom_components/zigbee2mqtt_manager/manifest.json` | `72fdd617c386772e445694dc904cdc646c66ddeea87451b5fb087e31e8d4bfab` |
-| `custom_components/zigbee2mqtt_manager/strings.json` | `aeccde74558be3f9956f75012d6b641a2dcfc767820ec94238484738431c6771` |
+| `custom_components/zigbee2mqtt_manager/manifest.json` | `eb92414d0bb719a76e90918491886ad507719c1594bab9e2a2df276973956735` |
+| `custom_components/zigbee2mqtt_manager/strings.json` | `54e0e39e27ea1339e1b6c548aa1a1c819e85b07b655fc0730468cf0aa0ba197e` |
 | `custom_components/zigbee2mqtt_manager/icons.json` | `7edb380606df1bfbae5954235fcab84bed87d0b0d5a1c40834653dbd1a7c3d7e` |
-| `custom_components/zigbee2mqtt_manager/translations/de.json` | `aeccde74558be3f9956f75012d6b641a2dcfc767820ec94238484738431c6771` |
-| `custom_components/zigbee2mqtt_manager/translations/en.json` | `156ed4810d8669cf7902636b448d67324f0bb62c5fc126e4d8fa31abf7c8447c` |
-| `custom_components/zigbee2mqtt_manager/translations/nl.json` | `9e43b07849b258ef69c4b3f82c2d4998c1c95ef4c85932d1621cfefcf8a21762` |
-| `custom_components/zigbee2mqtt_manager/translations/fr.json` | `71149bccf71eb7dc0f76c7e5c5f8b481fff648788df480919e54378d29d758f0` |
-| `custom_components/zigbee2mqtt_manager/translations/es.json` | `b9de6d40aa8a6d9c905843f26e332055584c14dde4e98b27cb8caa8bf2898166` |
-| `custom_components/zigbee2mqtt_manager/translations/sr.json` | `53a6c405a41276e4215524df283f8c296290c67563c5748c1989f058432f007a` |
-| `custom_components/zigbee2mqtt_manager/translations/ro.json` | `d01f64e5b3e368d0fe8a684cf22279159d851a58ef72d484da487bd045dc6582` |
-| `custom_components/zigbee2mqtt_manager/translations/it.json` | `8983ec8962217c1985769261a9c3e64cb2842b005c9045613e44c918cbe5ec38` |
-| `custom_components/zigbee2mqtt_manager/translations/sr-Latn.json` | `6d156b4dee22f211910aad8e591bfe62952337d5e4b2e470a79617db234a31e7` |
+| `custom_components/zigbee2mqtt_manager/translations/de.json` | `54e0e39e27ea1339e1b6c548aa1a1c819e85b07b655fc0730468cf0aa0ba197e` |
+| `custom_components/zigbee2mqtt_manager/translations/en.json` | `908406c27dc634be8e5032a2723f20d93a70e4e146dcc475b64a8af7686ebb0b` |
+| `custom_components/zigbee2mqtt_manager/translations/nl.json` | `8958ed4c0344c295b0111c963e945b869ff1fef07ce25b22b1b7406a4ed4fb99` |
+| `custom_components/zigbee2mqtt_manager/translations/fr.json` | `00d6d115422f47705000ecb7a1609c9f9508f1a7f89ce64cb63efc58918a5021` |
+| `custom_components/zigbee2mqtt_manager/translations/es.json` | `b0e716331073eda4032896aceb95883ae4befb72a345c6ef37d90020a539331f` |
+| `custom_components/zigbee2mqtt_manager/translations/sr.json` | `4ba3af6b2f2a2c18a58d37ea7fee88703891126248817eec9c58e897395ad742` |
+| `custom_components/zigbee2mqtt_manager/translations/ro.json` | `8106600448920acafa23c33d076049eae53cd647bab315d419742732d237f75d` |
+| `custom_components/zigbee2mqtt_manager/translations/it.json` | `1689fed6bd9d127f01e7e147dc76086592379d2f0bac4adcba1ffb4d301f1612` |
+| `custom_components/zigbee2mqtt_manager/translations/sr-Latn.json` | `5cc912f410e10eee2c32c669f642038e9444c744cdf6ee6707dffda4e2f73694` |
 | `hacs.json` | `8939982e245783f7a41fb7f76e3da661b7250b5cec9385085ab68f19cea5cfda` |
+
+## Datenschutz und Rückmeldung
+
+Ohne Klick wird nichts gesendet. Der Haken zeigt vorher, was übertragen wird (Projekt, Version, Funktion, Home-Assistant-Version), und sendet es an https://feedback.meinesmartewelt.de/. Das Popup für Fehler, Rückmeldung und Wunsch lädt erst nach einem Klick die Seite auf feedback.meinesmartewelt.de; Projekt, Version, Funktion und Home-Assistant-Version stehen dabei in der Adresse. Individuelle Hilfe: [meine Tickets](https://meinesmartewelt.de/meine-tickets).
+
+## Meine smarte Welt
+
+Folgen unterstützt meine Arbeit: [YouTube](https://www.youtube.com/@meinesmartewelt?sub_confirmation=1) · [Facebook](https://www.facebook.com/meinesmartewelt) · [Instagram](https://www.instagram.com/meinesmartewelt) · [TikTok](https://www.tiktok.com/@meinesmartewelt) · [GitHub](https://github.com/meine-smarte-welt) · [Blog](https://meinesmartewelt.de)
 
 ## Lizenz
 

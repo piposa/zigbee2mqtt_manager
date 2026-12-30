@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Zigbee2MQTT Manager",
-        "description": "Conectează managerul la instanța ta Zigbee2MQTT, implicit prin integrarea MQTT din Home Assistant. Opțional: un alt broker MQTT (câmpurile de mai jos).",
+        "description": "Conectează managerul la instanța ta Zigbee2MQTT, implicit prin integrarea MQTT din Home Assistant. Opțional: un alt broker MQTT (câmpurile de mai jos).\n\nÎți place integrarea? [Abonează-te pe YouTube]({youtube_url}) · [Susține]({support_url}) – toate funcțiile rămân utilizabile și fără.",
         "data": {
           "base_topic": "Topic de bază",
           "low_battery_threshold": "Prag pentru „baterie slabă” (%)",
@@ -15,7 +15,7 @@
         },
         "data_description": {
           "base_topic": "Corespunde cu `mqtt.base_topic` din configurația Zigbee2MQTT (implicit: zigbee2mqtt).",
-          "broker_host": "Lasă gol dacă Zigbee2MQTT folosește brokerul MQTT al Home Assistant. Altfel introdu adresa brokerului, de ex. o a doua locație accesată prin VPN. Experimental, testat doar sumar."
+          "broker_host": "Lasă gol dacă Zigbee2MQTT folosește brokerul MQTT al Home Assistant. Altfel introdu adresa brokerului, de ex. o a doua locație accesată prin VPN."
         }
       },
       "reconfigure": {
@@ -30,7 +30,7 @@
         },
         "data_description": {
           "base_topic": "Trebuie să corespundă cu `mqtt.base_topic` din Zigbee2MQTT.",
-          "broker_host": "Lasă gol dacă Zigbee2MQTT folosește brokerul MQTT al Home Assistant. Altfel introdu adresa brokerului, de ex. o a doua locație accesată prin VPN. Experimental, testat doar sumar."
+          "broker_host": "Lasă gol dacă Zigbee2MQTT folosește brokerul MQTT al Home Assistant. Altfel introdu adresa brokerului, de ex. o a doua locație accesată prin VPN."
         }
       }
     },
@@ -49,7 +49,7 @@
     "step": {
       "init": {
         "title": "Zigbee2MQTT Manager – setări",
-        "description": "Versiune instalată: **{version}**\n\nTopicul de bază al acestei instanțe: **{base_topic}**\n\n{update_info}",
+        "description": "Versiune instalată: **{version}**\n\nTopicul de bază al acestei instanțe: **{base_topic}**\n\n{update_info}\n\nPăreri și dorințe: {feedback_url}\n\nÎți place integrarea? [Abonează-te pe YouTube]({youtube_url}) · [Susține]({support_url}) – toate funcțiile rămân utilizabile și fără.",
         "data": {
           "low_battery_threshold": "Prag pentru „baterie slabă” (%)",
           "critical_battery_threshold": "Prag pentru „baterie critică” (%)",
@@ -62,8 +62,7 @@
           "problem_include_stale": "„Fără semnal” contează ca problemă",
           "sidebar_panel": "Intrare în bara laterală",
           "sidebar_title": "Nume în bara laterală",
-          "network_url": "Adresa hărții rețelei (opțional)",
-          "experimental_enabled": "Afișează funcțiile experimentale"
+          "network_url": "Adresa hărții rețelei (opțional)"
         },
         "data_description": {
           "critical_battery_threshold": "Trebuie să fie mai mic sau egal cu pragul de „baterie slabă”.",
@@ -76,8 +75,7 @@
           "problem_include_stale": "Senzorul „Problemă” se activează și când un dispozitiv a tăcut mai mult decât timpul setat. Atenție la dispozitivele care trimit rar.",
           "sidebar_panel": "Afișează cardul ca pagină proprie în bara laterală (doar pentru administratori), fără să fie nevoie de un dashboard.",
           "sidebar_title": "Eticheta intrării din bara laterală (implicit: „Zigbee2MQTT Manager”). Util dacă aplicația Z2M cu aceeași iconiță apare și ea acolo. Are efect imediat.",
-          "network_url": "Unde duce butonul „Rețea”, de ex. harta rețelei din interfața Zigbee2MQTT (http://… sau o cale ca /hassio/ingress/…). Lasă gol pentru a folosi adresa din configurația Z2M sau aplicația Zigbee2MQTT din bara laterală.",
-          "experimental_enabled": "Deblochează funcții netestate (editarea valorilor numerice, listă de dispozitive pe mai multe coloane). Implicit dezactivat. Fiecare funcție se activează apoi separat în card, la Setări → Experimental, iar cardul trebuie să aibă activat „Afișează funcțiile experimentale”."
+          "network_url": "Unde duce butonul „Rețea”, de ex. harta rețelei din interfața Zigbee2MQTT (http://… sau o cale ca /hassio/ingress/…). Lasă gol pentru a folosi adresa din configurația Z2M sau aplicația Zigbee2MQTT din bara laterală."
         }
       }
     },

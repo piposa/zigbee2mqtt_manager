@@ -1,5 +1,12 @@
-| [🇩🇪<br>**Deutsch**](README.md) | [🇬🇧<br>**English**](README.en.md) | 🇳🇱<br>**Nederlands** | [🇫🇷<br>**Français**](README.fr.md) | [🇪🇸<br>**Español**](README.es.md) | [🇮🇹<br>**Italiano**](README.it.md) | [🇷🇸<br>**Српски**](README.sr.md) |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| [🇩🇪<br>**Deutsch**](README.md) | [🇬🇧<br>**English**](README.en.md) | 🇳🇱<br>**Nederlands** | [🇫🇷<br>**Français**](README.fr.md) | [🇪🇸<br>**Español**](README.es.md) | [🇮🇹<br>**Italiano**](README.it.md) | [🇷🇸<br>**Српски**](README.sr.md) | [🇷🇴<br>**Română**](README.ro.md) |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+
+[![Abonneren op YouTube](https://img.shields.io/badge/YouTube-Abonneren-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@meinesmartewelt?sub_confirmation=1)
+[![Facebook](https://img.shields.io/badge/Facebook-Volgen-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/meinesmartewelt)
+[![Instagram](https://img.shields.io/badge/Instagram-Volgen-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/meinesmartewelt)
+[![TikTok](https://img.shields.io/badge/TikTok-Volgen-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@meinesmartewelt)
+[![Blog](https://img.shields.io/badge/Blog-Lezen-3b6642)](https://meinesmartewelt.de)
+[![Steunen](https://img.shields.io/badge/Steunen-Linktree-ed8c2a)](https://meinesmartewelt.de/linktree)
 
 ![Zigbee2MQTT Manager – banner](docs/images/zigbee2mqtt_manager.webp)
 
@@ -12,6 +19,11 @@ Beheer Zigbee2MQTT zonder Home Assistant te verlaten: apparaten, batterijen, fir
 ## Inhoud
 
 - [Functies](#functies)
+- [Nieuw in 1.6.2](#nieuw-in-162)
+- [Nieuw in 1.6.1](#nieuw-in-161)
+- [Nieuw in 1.6.0](#nieuw-in-160)
+- [Nieuw in 1.5.1](#nieuw-in-151)
+- [Nieuw in 1.5.0](#nieuw-in-150)
 - [Nieuw in 1.4.0](#nieuw-in-140)
 - [Nieuw in 1.3.0](#nieuw-in-130)
 - [Nieuw in 1.2.1](#nieuw-in-121)
@@ -70,6 +82,44 @@ Verdere punten:
 - **Zoom:** `zoom` schaalt de hele kaart.
 - **Talen:** Duits, Engels, Nederlands, Frans en Spaans (volgens de taal van Home Assistant).
 - **Diagnose-download** met geanonimiseerde namen en IEEE-adressen.
+
+## Nieuw in 1.6.2
+
+- **Alle functies zijn nu gecontroleerd:** categorieën verbergen, Notification Center en externe MQTT-broker (feedback „werkt” vanuit de kaart). Badges, vinkje en kruisje vervallen, de functies blijven.
+- **Apparatenlijst met meerdere kolommen uit te schakelen (wens uit feedback):** Onder **Instellingen → Categorieën** kies je nu de **kolommen van de apparatenlijst** (Zoals in de kaarteditor, Automatisch, 1 tot 4). „1” schakelt de kolommen uit. Dit geldt voor deze browser en ook voor de zijbalkpagina.
+- **Meine smarte Welt:** Onder **Instellingen** staat nu ook „Steunen” (Linktree); de YouTube-link opent direct het abonneren. Alle functies blijven zonder abonnement of donatie bruikbaar.
+
+## Nieuw in 1.6.1
+
+- **Vijf functies zijn nu gecontroleerd:** getalwaarden instellen, eigen afbeeldingen, lijst in meerdere kolommen, statistieken, netwerkboom. **Nog experimenteel:** categorieën verbergen, Notification Center, externe MQTT-broker.
+- **Label verbergen na feedback (issue #32):** bij experimentele functies verdwijnt de badge na je feedback, per Home Assistant-gebruiker en versie. Onder **Instellingen** blijven ze in de lijst staan.
+
+## Nieuw in 1.6.0
+
+- **Experimentele functies zijn altijd zichtbaar en actief.** De hoofdschakelaar, `show_experimental` en de schakelaars per functie vervallen; opgeslagen waarden worden genegeerd. Dit vervangt de beschrijving onder “Nieuw in 1.4.0”.
+- **Label “Experimenteel”** met vinkje (werkt) en kruis (probleem); alle experimentele functies staan onder **Instellingen** en in [EXPERIMENTELL.md](EXPERIMENTELL.md) (Duits).
+- Het tabblad **Bridge** heet nu **Instellingen**, met feedback, wensen, categorieën en “Meine smarte Welt”.
+- **Statistieken** is een gewoon tabblad (`show_statistics`). Brede kaarten tonen meerdere kolommen (`list_columns: 1` zet dit uit).
+- **Getalwaarden instellen** vraagt nu eerst om bevestiging.
+
+## Nieuw in 1.5.1
+
+- **Statistiek, online/offline (foutmelding):** Meldt Zigbee2MQTT geen beschikbaarheid, dan toonde de tab "0 online, 0 offline" en stonden de apparaten alleen als "onbekend" in de balk eronder. Nu is er een tegel **Onbekend** en, zolang geen apparaat online of offline meldt, een hint om `availability: true` in Zigbee2MQTT aan te zetten.
+- **Foto maken op Android (foutmelding):** De knop opende hetzelfde bestandsvenster als "Uploaden". Nu opent eerst de **eigen cameraweergave**, ook op telefoon en tablet (alleen met HTTPS). Zonder HTTPS of cameratoegang valt de kaart terug op de camera-app van het apparaat via het bestandsveld. Wordt de camera uitdrukkelijk geweigerd, dan verschijnt een hint.
+- **Functies (Expose) in de pop-up (foutmelding):** De tweede schuifbalk is weg (de lijst scrolt niet meer apart) en bij getalvelden staat het label nu **boven** de regelaar. Eerder werd het naast de regelaar samengedrukt (bijvoorbeeld "ti  mer" in plaats van `timer`).
+- Volledig achterwaarts compatibel; nieuw is alleen één vertaalsleutel van de kaart (`st_avail_hint`).
+
+## Nieuw in 1.5.0
+
+> **Teststatus:** Backend (netwerkopbouw, statistiek, afbeeldingscontrole) met testprogramma's; kaart in Chrome (headless) met gesimuleerde gegevens: alle tabs, schuifregelaar en directe invoer (ook negatieve waarden), statistiek, afbeelding uploaden (grote JPEG en PNG, geschaald tot maximaal 640 pixels), foto met een gesimuleerde camera, afbeelding verwijderen, alle negen taalvarianten, zonder JavaScript-fouten. **Niet** op echte hardware, niet in een draaiende Home Assistant-installatie, niet met een echte camera en niet in de companion-app.
+
+- **Netwerkkaart volgt de gemelde ouderknooppunten (issue #31):** De routerboom wordt nu opgebouwd uit het veld `relationship` van de buurtabellen (0 = ouder); de LQI-benadering is alleen nog een terugvaloptie voor routers zonder gemelde ouder. Cycli worden opgelost. Het routeruitklapmenu onder de kaart toont waar de ouder vandaan komt (gemeld of geschat) en, indien afwijkend, de goedkoopste route. **Dit vervangt het eerdere gedrag zonder schakelaar.**
+- **Getallen met schuifregelaar en directe invoer, ook negatief (issue #26, nog steeds experimenteel `expose_numeric_edit`):** Schrijfbare getallen hebben een schuifregelaar en een invoerveld die elkaar volgen. Negatieve waarden werken (bijvoorbeeld offset of kalibratie), ook in de apparaatopties. Zonder grenzen van Zigbee2MQTT blijft het veld vrij en gebruikt de regelaar een zacht bereik.
+- **Statistiek (nieuw, experimenteel `statistics_tab`):** Een eigen tab met tegels en balken: apparaattypen, voeding, fabrikanten en modellen, signaalkwaliteit (goed/gemiddeld/zwak), batterij, laatst gezien, firmwarestatus en netwerkgegevens. De berekening gebeurt in de backend.
+- **Eigen apparaatafbeeldingen (nieuw, experimenteel `device_images`):** In de pop-up onder **Afbeelding** een afbeelding **uploaden** of met de **camera** een foto maken. Ze wordt vóór het uploaden in de browser verkleind (maximaal 640 pixels, miniatuur 160 pixels); de backend controleert formaat en grootte opnieuw. De eigen afbeelding vervangt in lijst en pop-up de standaardafbeelding. Op een telefoon opent de camera-app, op een desktop een cameraweergave (alleen met HTTPS).
+- **Logo als pictogram:** Het logo is in Home Assistant beschikbaar als pictogram `zmm:logo` (bijvoorbeeld in tegels en knoppen). Een integratie kan het voorvoegsel `mdi:` niet uitbreiden, vandaar een eigen pictogramset.
+- **Servisch in de kaart (dank aan Brano, PR #29)** en **Roemeense README (dank aan de auteur van PR #30)** overgenomen.
+- **1.4.0 → 1.5.0 is volledig achterwaarts compatibel:** er is niets verwijderd of hernoemd; nieuw zijn de acties `set_image` en `remove_image`, het WebSocket-commando `zigbee2mqtt_manager/images`, de experimentele functies `device_images` en `statistics_tab` en het pictogram `zmm:logo`.
 
 ## Nieuw in 1.4.0
 
@@ -318,6 +368,8 @@ Alle schrijfacties (hernoemen, opties, functies omzetten, verwijderen, firmware,
 - **Nieuw in 1.2.1, teststatus:** netwerkknop, entiteits- en apparaatlinks, grijze ontbrekende apparaten en het naamdialoogvenster zijn getest met gesimuleerde gegevens, **niet op echte hardware of een echte Home Assistant-installatie**. De Servische kaart is maar gedeeltelijk vertaald.
 - **Teststand 1.3.0:** Getest zijn de verwerking van de netwerkkaart (knopen en verbindingen inlezen, boom opbouwen, defecte antwoorden) met een testprogramma en de kaart in een headless browser (Chromium) met gesimuleerde gegevens (10 routers, 40 eindapparaten, een router zonder verbinding): alle tabbladen, het apparaat-popup met de schakelaar, accordeons, bevestiging met twee klikken, laadtoestand en alleen-lezen-modus in alle zeven talen. **Niet getest:** op echte hardware en met het echte antwoord van Zigbee2MQTT (formaat, duur, belasting van het netwerk), met zeer grote netwerken, in de iOS-/Android-companion-app. Het Python-deel (opvragen van de netwerkkaart, opslag, offline negeren, installatie, **externe broker**, **Z2M-updatecontrole**) is alleen met `py_compile` en `pyflakes` op syntaxisfouten en onbekende namen gecontroleerd en **niet in Home Assistant uitgevoerd**; hetzelfde geldt voor het Notification-Center-deel van de schakelaar. De netwerktekening is een benadering van de echte routes. De Servische kaart is maar gedeeltelijk vertaald. Ook getest: het titelpictogram (aan/uit, kapot beeldbestand, lege of verborgen titel, titel met speciale tekens) en de kaarteditor in alle talen zijn in een headless browser getest; de editor in een echte Home Assistant-installatie (echt `ha-form`) is **niet** getest. Ook getest in een headless browser met gesimuleerde gegevens: het slepen van de netwerkkaart met de muis (horizontaal en verticaal, klik na het slepen onderdrukt, een gewone klik opent de popup), de beschrijving in lijst en popup (ook met een oude `show_comment: false` in de configuratie), de kaarteditor en alle tabbladen in alle acht taalvarianten. **Niet getest:** het optiesvenster met schuifregelaar en invoerveld in Home Assistant, slepen op echte apparaten en met touch, en het lezen van de beschrijving uit `bridge/devices` bij een echte Zigbee2MQTT.
 - **Teststand 1.3.1:** Het springen van de lijst kon in Chromium alleen worden nagebootst door `focus()` te laten scrollen zoals in Firefox/Safari (1.3.0 sprong, 1.3.1 niet). In Firefox, Safari, de companion-app en op een echte Home Assistant-installatie met 97 apparaten is het **niet getest**. Feedback is uitdrukkelijk welkom (vermeld de browser of app).
+- **Teststatus 1.5.1:** statistiekhint, cameraverloop (eigen weergave op een gesimuleerd touchapparaat, terugval op het bestandsveld) en exposeweergave in een headless browser getest. **Niet** op een echt Android-apparaat, niet in de companion-app (daar hangt de camera af van de toestemming van de app).
+- **Teststatus 1.5.0:** zie hierboven onder „Nieuw in 1.5.0”. **Niet getest:** echte hardware, de echte camera (rechten, staand/liggend), Firefox, Safari, companion-app, de netwerkkaart met de echte gegevens uit issue #31. **Servisch in de kaart** en de **Roemeense README** zijn niet door moedertaalsprekers gecontroleerd; `sr-Latn` ontstaat automatisch uit `sr`.
 - **Teststatus 1.4.0:** Backend met 50 testgevallen in een echte Home Assistant-testomgeving; kaart in Chrome (headless): alle zeven tabbladen, pop-up, alle negen taalvarianten, kolomaantal bij zeven breedtes, getalveld, editor, zonder JavaScript-fouten. **Niet gecontroleerd:** echte hardware, een draaiende Home Assistant-installatie, Firefox, Safari, companion-app. **Italiaans en Servisch** zijn **niet door moedertaalsprekers gecontroleerd**.
 
 ## Probleemoplossing
@@ -340,6 +392,11 @@ Alle schrijfacties (hernoemen, opties, functies omzetten, verwijderen, firmware,
 
 | Versie | Wijzigingen |
 |---|---|
+| **1.6.2** | Alle functies gecontroleerd; kolommen van de apparatenlijst kiesbaar onder „Instellingen”, ook in de zijbalk (wens uit feedback). |
+| **1.6.1** | Vijf functies gecontroleerd, drie nog experimenteel; badge verdwijnt na feedback (issue #32). |
+| **1.6.0** | Experimentele functies altijd zichtbaar, vinkje en kruis voor feedback, tabblad “Instellingen”, `show_statistics`, bevestiging bij getalwaarden. |
+| **1.5.1** | Opgelost: statistiek toont **Onbekend** en een hint over beschikbaarheid in plaats van alleen "0 online, 0 offline"; **Foto maken** opent op Android de cameraweergave; **Functies (Expose)** zonder tweede schuifbalk en met leesbaar label bij getalvelden. |
+| **1.5.0** | Opgelost: **netwerkkaart** volgt de gemelde ouders (issue #31). Getallen met **schuifregelaar en directe invoer**, ook negatief (issue #26). Nieuw (experimenteel): tab **Statistiek**, **eigen apparaatafbeeldingen** (upload of camera). Nieuw: pictogram **`zmm:logo`**. Overgenomen: Servisch in de kaart (PR #29), Roemeense README (PR #30). |
 | **1.4.0** | Nieuw (experimenteel, standaard uit): **getalwaarden** van schrijfbare functies instellen in de pop-up (issue #26) en **apparatenlijst in meerdere kolommen** (issue #24); hoofdschakelaar, kaartsleutel `show_experimental` en schakelaar per functie (zie `EXPERIMENTELL.md`). Nieuw: taal **Italiaans** (PR #25, Salvatore Scalzi), **Servisch** in het Notification Center (PR #28, Brano). |
 | **1.3.1** | Opgelost: de **apparatenlijst sprong tijdens het scrollen steeds terug naar boven** (met 97 apparaten nauwelijks bruikbaar). Vermoedelijke oorzaak: bij elke hertekening gaf de kaart het laatst gebruikte veld (zoeken, sortering, groeperen, filter) met `focus()` weer de focus; Firefox, Safari en de companion-app scrollen dat veld dan in beeld, dus naar boven. Een veld dat nog focus heeft blijft nu ongemoeid, een vervangen veld krijgt de focus terug zonder te scrollen, en de kaart herstelt na elke hertekening de scrollpositie. |
 | **1.3.0** | Nieuw: **netwerkkaart** in de categorie Netwerk (coördinator, routers en eindapparaat-wolken als tekening, daaronder per router een accordeon met de verbindingen; inlezen met „Netwerk opnieuw inlezen”), met **zoom** (zoombalk, twee-vingergebaar, Ctrl + muiswiel) en **slepen met ingedrukte muisknop** in alle richtingen. Nieuw: de **beschrijving** uit Zigbee2MQTT in de apparatenlijst en bovenaan de apparaat-popup (issue #16; kaartoptie nu `show_description`, de fabrikanttekst heet nu **Productbeschrijving**). Nieuw: **getalvelden in het optiesvenster met invoerveld naast de schuifregelaar** (issue #17); `max_rows` en `zoom` zijn invoervelden in de kaarteditor. Nieuw: **verloren apparaten** (al dagen geen bericht) gelden als offline, instelling „Verloren” na (dagen). Nieuw: **offline-status negeren** per apparaat (issue #15). Nieuw: optionele **externe MQTT-broker** (issue #14, experimenteel). Nieuw: **Zigbee2MQTT-updatecontrole met melding en notificatie** (PR #18, @seebaer1976). Nieuw: **pictogram van de integratie naast de kaarttitel** (`show_title_icon`). Nieuw: **kaarteditor in meerdere talen** (issue #22). Nieuw: taal **Roemeens** (PR #21, dank aan @robex2005). De issues #12 en #13 waren al met 1.2.2 opgelost. |
@@ -357,19 +414,27 @@ Elk `.py`-, `.js`- en `.yaml`-bestand heeft op de eerste regel een SHA-256-hash 
 
 | Bestand | SHA-256 |
 |---|---|
-| `custom_components/zigbee2mqtt_manager/manifest.json` | `fdddc3a81a622d97b76ea750053325adfce990efefe2bef3a65c6dcfc3f745d7` |
-| `custom_components/zigbee2mqtt_manager/strings.json` | `aeccde74558be3f9956f75012d6b641a2dcfc767820ec94238484738431c6771` |
+| `custom_components/zigbee2mqtt_manager/manifest.json` | `37881992bdad5573649f51e7d0922056653f2cff380818527a2a2969117fd5e6` |
+| `custom_components/zigbee2mqtt_manager/strings.json` | `54e0e39e27ea1339e1b6c548aa1a1c819e85b07b655fc0730468cf0aa0ba197e` |
 | `custom_components/zigbee2mqtt_manager/icons.json` | `7edb380606df1bfbae5954235fcab84bed87d0b0d5a1c40834653dbd1a7c3d7e` |
-| `custom_components/zigbee2mqtt_manager/translations/de.json` | `aeccde74558be3f9956f75012d6b641a2dcfc767820ec94238484738431c6771` |
-| `custom_components/zigbee2mqtt_manager/translations/en.json` | `156ed4810d8669cf7902636b448d67324f0bb62c5fc126e4d8fa31abf7c8447c` |
-| `custom_components/zigbee2mqtt_manager/translations/nl.json` | `9e43b07849b258ef69c4b3f82c2d4998c1c95ef4c85932d1621cfefcf8a21762` |
-| `custom_components/zigbee2mqtt_manager/translations/fr.json` | `71149bccf71eb7dc0f76c7e5c5f8b481fff648788df480919e54378d29d758f0` |
-| `custom_components/zigbee2mqtt_manager/translations/es.json` | `b9de6d40aa8a6d9c905843f26e332055584c14dde4e98b27cb8caa8bf2898166` |
-| `custom_components/zigbee2mqtt_manager/translations/sr.json` | `53a6c405a41276e4215524df283f8c296290c67563c5748c1989f058432f007a` |
-| `custom_components/zigbee2mqtt_manager/translations/ro.json` | `d01f64e5b3e368d0fe8a684cf22279159d851a58ef72d484da487bd045dc6582` |
-| `custom_components/zigbee2mqtt_manager/translations/it.json` | `8983ec8962217c1985769261a9c3e64cb2842b005c9045613e44c918cbe5ec38` |
-| `custom_components/zigbee2mqtt_manager/translations/sr-Latn.json` | `6d156b4dee22f211910aad8e591bfe62952337d5e4b2e470a79617db234a31e7` |
+| `custom_components/zigbee2mqtt_manager/translations/de.json` | `54e0e39e27ea1339e1b6c548aa1a1c819e85b07b655fc0730468cf0aa0ba197e` |
+| `custom_components/zigbee2mqtt_manager/translations/en.json` | `908406c27dc634be8e5032a2723f20d93a70e4e146dcc475b64a8af7686ebb0b` |
+| `custom_components/zigbee2mqtt_manager/translations/nl.json` | `8958ed4c0344c295b0111c963e945b869ff1fef07ce25b22b1b7406a4ed4fb99` |
+| `custom_components/zigbee2mqtt_manager/translations/fr.json` | `00d6d115422f47705000ecb7a1609c9f9508f1a7f89ce64cb63efc58918a5021` |
+| `custom_components/zigbee2mqtt_manager/translations/es.json` | `b0e716331073eda4032896aceb95883ae4befb72a345c6ef37d90020a539331f` |
+| `custom_components/zigbee2mqtt_manager/translations/sr.json` | `4ba3af6b2f2a2c18a58d37ea7fee88703891126248817eec9c58e897395ad742` |
+| `custom_components/zigbee2mqtt_manager/translations/ro.json` | `8106600448920acafa23c33d076049eae53cd647bab315d419742732d237f75d` |
+| `custom_components/zigbee2mqtt_manager/translations/it.json` | `1689fed6bd9d127f01e7e147dc76086592379d2f0bac4adcba1ffb4d301f1612` |
+| `custom_components/zigbee2mqtt_manager/translations/sr-Latn.json` | `5cc912f410e10eee2c32c669f642038e9444c744cdf6ee6707dffda4e2f73694` |
 | `hacs.json` | `8939982e245783f7a41fb7f76e3da661b7250b5cec9385085ab68f19cea5cfda` |
+
+## Privacy en feedback
+
+Zonder klik wordt niets verzonden. Het vinkje toont eerst wat er wordt verzonden (project, versie, functie, Home Assistant-versie) en stuurt dit naar https://feedback.meinesmartewelt.de/. Het venster voor problemen, feedback en wensen laadt de pagina op feedback.meinesmartewelt.de pas na een klik; die gegevens staan in het adres. Persoonlijke hulp: [mijn tickets](https://meinesmartewelt.de/meine-tickets).
+
+## Meine smarte Welt
+
+Volgen steunt mijn werk: [YouTube](https://www.youtube.com/@meinesmartewelt?sub_confirmation=1) · [Facebook](https://www.facebook.com/meinesmartewelt) · [Instagram](https://www.instagram.com/meinesmartewelt) · [TikTok](https://www.tiktok.com/@meinesmartewelt) · [GitHub](https://github.com/meine-smarte-welt) · [Blog](https://meinesmartewelt.de)
 
 ## Licentie
 

@@ -1,5 +1,12 @@
-| [🇩🇪<br>**Deutsch**](README.md) | [🇬🇧<br>**English**](README.en.md) | [🇳🇱<br>**Nederlands**](README.nl.md) | 🇫🇷<br>**Français** | [🇪🇸<br>**Español**](README.es.md) | [🇮🇹<br>**Italiano**](README.it.md) | [🇷🇸<br>**Српски**](README.sr.md) |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| [🇩🇪<br>**Deutsch**](README.md) | [🇬🇧<br>**English**](README.en.md) | [🇳🇱<br>**Nederlands**](README.nl.md) | 🇫🇷<br>**Français** | [🇪🇸<br>**Español**](README.es.md) | [🇮🇹<br>**Italiano**](README.it.md) | [🇷🇸<br>**Српски**](README.sr.md) | [🇷🇴<br>**Română**](README.ro.md) |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+
+[![S'abonner sur YouTube](https://img.shields.io/badge/YouTube-S%27abonner-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@meinesmartewelt?sub_confirmation=1)
+[![Facebook](https://img.shields.io/badge/Facebook-Suivre-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/meinesmartewelt)
+[![Instagram](https://img.shields.io/badge/Instagram-Suivre-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/meinesmartewelt)
+[![TikTok](https://img.shields.io/badge/TikTok-Suivre-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@meinesmartewelt)
+[![Blog](https://img.shields.io/badge/Blog-Lire-3b6642)](https://meinesmartewelt.de)
+[![Soutenir](https://img.shields.io/badge/Soutenir-Linktree-ed8c2a)](https://meinesmartewelt.de/linktree)
 
 ![Zigbee2MQTT Manager – bannière](docs/images/zigbee2mqtt_manager.webp)
 
@@ -12,6 +19,11 @@ Gérer Zigbee2MQTT sans quitter Home Assistant : appareils, batteries, mises à 
 ## Sommaire
 
 - [Fonctionnalités](#fonctionnalités)
+- [Nouveau dans la 1.6.2](#nouveau-dans-la-162)
+- [Nouveau dans la 1.6.1](#nouveau-dans-la-161)
+- [Nouveau dans la 1.6.0](#nouveau-dans-la-160)
+- [Nouveau dans la 1.5.1](#nouveau-dans-la-151)
+- [Nouveau dans la 1.5.0](#nouveau-dans-la-150)
 - [Nouveau dans la 1.4.0](#nouveau-dans-la-140)
 - [Nouveau dans la 1.3.0](#nouveau-dans-la-130)
 - [Nouveau dans la 1.2.1](#nouveau-dans-la-121)
@@ -70,6 +82,44 @@ Autres points :
 - **Zoom :** `zoom` met toute la carte à l'échelle.
 - **Langues :** allemand, anglais, néerlandais, français et espagnol (selon la langue de Home Assistant).
 - **Téléchargement de diagnostic** avec noms et adresses IEEE anonymisés.
+
+## Nouveau dans la 1.6.2
+
+- **Toutes les fonctions sont désormais vérifiées :** masquer les catégories, Notification Center et broker MQTT externe (retours « fonctionne » depuis la carte). Badges, coche et croix disparaissent, les fonctions restent.
+- **Liste multicolonne désactivable (souhait issu des retours) :** Sous **Paramètres → Catégories**, tu choisis maintenant les **colonnes de la liste d'appareils** (Comme dans l'éditeur, Automatique, 1 à 4). « 1 » désactive les colonnes. Valable pour ce navigateur et aussi dans l'entrée de la barre latérale.
+- **Meine smarte Welt :** Les **Paramètres** proposent aussi « Soutenir » (Linktree) ; le lien YouTube ouvre directement l'abonnement. Toutes les fonctions restent utilisables sans abonnement ni don.
+
+## Nouveau dans la 1.6.1
+
+- **Cinq fonctions sont désormais vérifiées :** saisie de valeurs numériques, images d'appareils, liste en plusieurs colonnes, statistiques, arbre du réseau. **Toujours expérimentales :** masquage des catégories, Notification Center, courtier MQTT externe.
+- **Masquer la mention après un retour (issue #32) :** pour les fonctions expérimentales, le badge disparaît après ton retour, par utilisateur Home Assistant et par version. Elles restent listées dans les **Paramètres**.
+
+## Nouveau dans la 1.6.0
+
+- **Les fonctions expérimentales sont toujours visibles et actives.** L'interrupteur principal, `show_experimental` et les interrupteurs par fonction disparaissent ; les valeurs enregistrées sont ignorées. Ceci remplace la description de la 1.4.0.
+- **Badge « Expérimental »** avec coche (fonctionne) et croix (problème) ; la liste complète figure dans **Paramètres** et dans [EXPERIMENTELL.md](EXPERIMENTELL.md) (en allemand).
+- L'onglet **Bridge** s'appelle désormais **Paramètres**, avec retours, souhaits, catégories et « Meine smarte Welt ».
+- **Statistiques** est un onglet normal (`show_statistics`). Les cartes larges affichent plusieurs colonnes (`list_columns: 1` pour désactiver).
+- **La saisie de valeurs numériques** demande maintenant une confirmation.
+
+## Nouveau dans la 1.5.1
+
+- **Statistiques, en ligne/hors ligne (rapport d'erreur) :** Si Zigbee2MQTT ne signale pas la disponibilité, l'onglet affichait « 0 en ligne, 0 hors ligne » et les appareils n'apparaissaient que comme « inconnu » dans la barre. Il y a maintenant une tuile **Inconnu** et, tant qu'aucun appareil ne signale en ligne ou hors ligne, une indication pour activer `availability: true` dans Zigbee2MQTT.
+- **Prendre une photo sur Android (rapport d'erreur) :** Le bouton ouvrait la même boîte de fichier que « Téléverser ». Désormais la **vue caméra propre** s'ouvre d'abord, aussi sur smartphone et tablette (HTTPS uniquement). Sans HTTPS ou sans accès à la caméra, la carte se rabat sur l'application photo de l'appareil via le champ de fichier. Si la caméra est explicitement refusée, une indication s'affiche.
+- **Fonctions (Expose) dans la fenêtre (rapport d'erreur) :** La deuxième barre de défilement a disparu (la liste ne défile plus à part) et, pour les champs numériques, l'étiquette est maintenant **au-dessus** du curseur. Avant, elle était écrasée à côté du curseur (par exemple « ti  mer » au lieu de `timer`).
+- Entièrement rétrocompatible ; seule nouveauté : une clé de traduction de la carte (`st_avail_hint`).
+
+## Nouveau dans la 1.5.0
+
+> **État des tests :** Backend (construction du réseau, statistiques, contrôle des images) avec des programmes de test ; carte dans Chrome (headless) avec des données simulées : tous les onglets, curseur et saisie directe (valeurs négatives comprises), statistiques, envoi d'image (grand JPEG et PNG, réduit à 640 pixels au maximum), photo avec une caméra simulée, suppression de l'image, les neuf variantes de langue, sans erreur JavaScript. **Pas** sur du matériel réel, pas dans une installation Home Assistant en fonctionnement, pas avec une vraie caméra et pas dans l'application compagnon.
+
+- **La carte du réseau suit les parents signalés (issue #31) :** L'arbre des routeurs est désormais construit à partir du champ `relationship` des tables de voisins (0 = parent) ; l'estimation LQI ne sert plus que de solution de repli pour les routeurs sans parent signalé. Les cycles sont résolus. L'accordéon du routeur sous la carte indique l'origine du parent (signalé ou estimé) et, s'il diffère, le chemin le moins coûteux. **Cela remplace l'ancien comportement, sans interrupteur.**
+- **Nombres avec curseur et saisie directe, aussi négatifs (issue #26, toujours expérimental `expose_numeric_edit`) :** Les nombres modifiables ont un curseur et un champ de saisie qui se suivent. Les valeurs négatives fonctionnent (par exemple décalage ou calibrage), aussi dans les options de l'appareil. Sans limites de Zigbee2MQTT, le champ reste libre et le curseur utilise une plage souple.
+- **Statistiques (nouveau, expérimental `statistics_tab`) :** Un onglet avec tuiles et barres : types d'appareils, alimentation, fabricants et modèles, qualité du signal (bonne/moyenne/faible), batterie, vu en dernier, état du firmware et données du réseau. Le calcul se fait dans le backend.
+- **Images d'appareils personnalisées (nouveau, expérimental `device_images`) :** Dans la fenêtre, sous **Image**, **téléverser** une image ou **prendre une photo** avec la caméra. Elle est réduite dans le navigateur avant l'envoi (640 pixels au maximum, miniature 160 pixels) ; le backend revérifie le format et la taille. L'image personnalisée remplace l'image par défaut dans la liste et la fenêtre. Sur un téléphone, l'application photo s'ouvre ; sur un ordinateur, une vue caméra (HTTPS uniquement).
+- **Logo comme icône :** Le logo est disponible dans Home Assistant comme icône `zmm:logo` (par exemple dans des tuiles et des boutons). Une intégration ne peut pas compléter le préfixe `mdi:` ; d'où un jeu d'icônes à part.
+- **Serbe dans la carte (merci à Brano, PR #29)** et **README roumain (merci à l'auteur de la PR #30)** repris.
+- **1.4.0 → 1.5.0 est entièrement rétrocompatible :** rien n'a été supprimé ni renommé ; nouveaux : les actions `set_image` et `remove_image`, la commande WebSocket `zigbee2mqtt_manager/images`, les fonctions expérimentales `device_images` et `statistics_tab` et l'icône `zmm:logo`.
 
 ## Nouveau dans la 1.4.0
 
@@ -318,6 +368,8 @@ Toutes les actions en écriture (renommer, options, commuter des fonctions, supp
 - **Nouveau dans la 1.2.1, état des tests :** bouton réseau, liens d'entité et d'appareil, appareils absents grisés et boîte de dialogue du nom ont été vérifiés avec des données simulées, **pas sur du matériel réel ni sur une vraie installation Home Assistant**. La carte serbe n'est que partiellement traduite.
 - **État des tests 1.3.0 :** Ont été testés le traitement de la carte du réseau (lecture des nœuds et liaisons, construction de l'arbre, réponses défectueuses) avec un programme de test, et la carte dans un navigateur headless (Chromium) avec des données simulées (10 routeurs, 40 appareils terminaux, un routeur sans connexion) : tous les onglets, la fenêtre de l'appareil avec l'interrupteur, les accordéons, la confirmation en deux clics, l'état de chargement et le mode lecture seule dans les sept langues. **Non testé :** sur du matériel réel et avec la vraie réponse de Zigbee2MQTT (format, durée, charge du réseau), avec de très grands réseaux, dans l'application compagnon iOS/Android. La partie Python (demande de la carte du réseau, stockage, ignorer hors ligne, configuration, **broker externe**, **vérification des mises à jour Z2M**) n'a été contrôlée qu'avec `py_compile` et `pyflakes` (erreurs de syntaxe, noms inconnus) et **n'a pas été exécutée dans Home Assistant** ; il en va de même pour la partie Notification Center de l'interrupteur. Le dessin du réseau est une approximation des routes réelles. La carte serbe n'est traduite que partiellement. Également testé : l'icône du titre (activée/désactivée, fichier image défectueux, titre vide ou masqué, titre avec caractères spéciaux) et l'éditeur de carte dans toutes les langues ont été vérifiés dans un navigateur headless ; l'éditeur dans une vraie installation Home Assistant (vrai `ha-form`) n'est **pas** testé. Également testé dans un navigateur headless avec des données simulées : le glissement de la carte du réseau à la souris (horizontal et vertical, clic supprimé après le glissement, un clic normal ouvre la fenêtre), la description dans la liste et la fenêtre (aussi avec un ancien `show_comment: false` dans la configuration), l'éditeur de carte et tous les onglets dans les huit variantes de langue. **Non testé :** la boîte de dialogue des options avec curseur et champ de saisie dans Home Assistant, le glissement sur de vrais appareils et au toucher, et la lecture de la description depuis `bridge/devices` avec un vrai Zigbee2MQTT.
 - **État des tests 1.3.1 :** Dans Chromium, le saut de la liste n'a pu être reproduit qu'en faisant défiler `focus()` comme dans Firefox/Safari (la 1.3.0 sautait, la 1.3.1 non). Ce n'est **pas testé** dans Firefox, Safari, l'application compagnon ni sur une vraie installation Home Assistant avec 97 appareils. Vos retours sont les bienvenus (indiquez le navigateur ou l'application).
+- **État des tests 1.5.1 :** indication des statistiques, déroulement de la caméra (vue propre sur un appareil tactile simulé, repli sur le champ de fichier) et affichage Expose vérifiés dans un navigateur headless. **Pas** sur un vrai appareil Android, pas dans l'application compagnon (la caméra y dépend de l'autorisation de l'application).
+- **État des tests 1.5.0 :** voir plus haut sous « Nouveau dans la 1.5.0 ». **Non testé :** matériel réel, la vraie caméra (autorisations, portrait/paysage), Firefox, Safari, application compagnon, la carte du réseau avec les données réelles de l'issue #31. Le **serbe dans la carte** et le **README roumain** n'ont pas été vérifiés par des locuteurs natifs ; `sr-Latn` est généré automatiquement à partir de `sr`.
 - **État des tests 1.4.0 :** Backend avec 50 cas de test dans un vrai environnement de test Home Assistant ; carte dans Chrome (headless) : les sept onglets, la fenêtre, les neuf variantes de langue, le nombre de colonnes à sept largeurs, le champ numérique, l'éditeur, sans erreur JavaScript. **Non vérifié :** matériel réel, installation Home Assistant en fonctionnement, Firefox, Safari, application compagnon. **L'italien et le serbe** ne sont **pas vérifiés par des locuteurs natifs**.
 
 ## Dépannage
@@ -340,6 +392,11 @@ Toutes les actions en écriture (renommer, options, commuter des fonctions, supp
 
 | Version | Modifications |
 |---|---|
+| **1.6.2** | Toutes les fonctions vérifiées ; colonnes de la liste réglables dans « Paramètres », aussi dans la barre latérale (souhait issu des retours). |
+| **1.6.1** | Cinq fonctions vérifiées, trois encore expérimentales ; le badge disparaît après un retour (issue #32). |
+| **1.6.0** | Fonctions expérimentales toujours visibles, coche et croix pour les retours, onglet « Paramètres », `show_statistics`, confirmation des valeurs numériques. |
+| **1.5.1** | Corrigé : les statistiques affichent **Inconnu** et une indication sur la disponibilité au lieu de seulement « 0 en ligne, 0 hors ligne » ; **Prendre une photo** ouvre la vue caméra sur Android ; **Fonctions (Expose)** sans deuxième barre de défilement et avec une étiquette lisible pour les champs numériques. |
+| **1.5.0** | Corrigé : la **carte du réseau** suit les parents signalés (issue #31). Nombres avec **curseur et saisie directe**, aussi négatifs (issue #26). Nouveau (expérimental) : onglet **Statistiques**, **images d'appareils personnalisées** (envoi ou caméra). Nouveau : icône **`zmm:logo`**. Repris : serbe dans la carte (PR #29), README roumain (PR #30). |
 | **1.4.0** | Nouveau (expérimental, désactivé par défaut) : définir les **valeurs numériques** des fonctions modifiables dans la fenêtre (issue #26) et **liste des appareils sur plusieurs colonnes** (issue #24) ; interrupteur principal, clé `show_experimental` et interrupteur par fonction (voir `EXPERIMENTELL.md`). Nouveau : langue **italien** (PR #25, Salvatore Scalzi), **serbe** dans le Notification Center (PR #28, Brano). |
 | **1.3.1** | Corrigé : la **liste des appareils remontait sans cesse en haut pendant le défilement** (peu utilisable avec 97 appareils). Cause supposée : à chaque redessin, la carte redonnait le focus au dernier champ utilisé (recherche, tri, regroupement, filtre) avec `focus()` ; Firefox, Safari et l'application compagnon font alors défiler ce champ dans la vue, donc vers le haut. Un champ qui a encore le focus n'est désormais plus touché, un champ remplacé retrouve le focus sans défilement, et la carte rétablit la position de défilement après chaque redessin. |
 | **1.3.0** | Nouveau : **carte du réseau** dans la catégorie Réseau (coordinateur, routeurs et nuages d'appareils terminaux en dessin, en dessous un accordéon par routeur avec les connexions ; lecture via « Relire le réseau »), avec **zoom** (barre de zoom, geste à deux doigts, Ctrl + molette) et **déplacement en maintenant le bouton de la souris** dans toutes les directions. Nouveau : la **description** de Zigbee2MQTT dans la liste des appareils et en haut de la fenêtre de l'appareil (issue #16 ; option de carte désormais `show_description`, le texte du fabricant s'appelle **Description du produit**). Nouveau : **champs numériques dans la boîte de dialogue des options avec un champ de saisie à côté du curseur** (issue #17) ; `max_rows` et `zoom` sont des champs de saisie dans l'éditeur de carte. Nouveau : **appareils perdus** (aucun message depuis des jours) considérés hors ligne, réglage « Perdu » après (jours). Nouveau : **ignorer l'état hors ligne** par appareil (issue #15). Nouveau : **broker MQTT externe** en option (issue #14, expérimental). Nouveau : **vérification des mises à jour de Zigbee2MQTT avec avis et notification** (PR #18, @seebaer1976). Nouveau : **icône de l'intégration à côté du titre de la carte** (`show_title_icon`). Nouveau : **éditeur de carte en plusieurs langues** (issue #22). Nouveau : langue **roumain** (PR #21, merci à @robex2005). Les issues #12 et #13 étaient déjà corrigées en 1.2.2. |
@@ -357,19 +414,27 @@ Chaque fichier `.py`, `.js` et `.yaml` porte en première ligne un hash SHA-256 
 
 | Fichier | SHA-256 |
 |---|---|
-| `custom_components/zigbee2mqtt_manager/manifest.json` | `fdddc3a81a622d97b76ea750053325adfce990efefe2bef3a65c6dcfc3f745d7` |
-| `custom_components/zigbee2mqtt_manager/strings.json` | `aeccde74558be3f9956f75012d6b641a2dcfc767820ec94238484738431c6771` |
+| `custom_components/zigbee2mqtt_manager/manifest.json` | `37881992bdad5573649f51e7d0922056653f2cff380818527a2a2969117fd5e6` |
+| `custom_components/zigbee2mqtt_manager/strings.json` | `54e0e39e27ea1339e1b6c548aa1a1c819e85b07b655fc0730468cf0aa0ba197e` |
 | `custom_components/zigbee2mqtt_manager/icons.json` | `7edb380606df1bfbae5954235fcab84bed87d0b0d5a1c40834653dbd1a7c3d7e` |
-| `custom_components/zigbee2mqtt_manager/translations/de.json` | `aeccde74558be3f9956f75012d6b641a2dcfc767820ec94238484738431c6771` |
-| `custom_components/zigbee2mqtt_manager/translations/en.json` | `156ed4810d8669cf7902636b448d67324f0bb62c5fc126e4d8fa31abf7c8447c` |
-| `custom_components/zigbee2mqtt_manager/translations/nl.json` | `9e43b07849b258ef69c4b3f82c2d4998c1c95ef4c85932d1621cfefcf8a21762` |
-| `custom_components/zigbee2mqtt_manager/translations/fr.json` | `71149bccf71eb7dc0f76c7e5c5f8b481fff648788df480919e54378d29d758f0` |
-| `custom_components/zigbee2mqtt_manager/translations/es.json` | `b9de6d40aa8a6d9c905843f26e332055584c14dde4e98b27cb8caa8bf2898166` |
-| `custom_components/zigbee2mqtt_manager/translations/sr.json` | `53a6c405a41276e4215524df283f8c296290c67563c5748c1989f058432f007a` |
-| `custom_components/zigbee2mqtt_manager/translations/ro.json` | `d01f64e5b3e368d0fe8a684cf22279159d851a58ef72d484da487bd045dc6582` |
-| `custom_components/zigbee2mqtt_manager/translations/it.json` | `8983ec8962217c1985769261a9c3e64cb2842b005c9045613e44c918cbe5ec38` |
-| `custom_components/zigbee2mqtt_manager/translations/sr-Latn.json` | `6d156b4dee22f211910aad8e591bfe62952337d5e4b2e470a79617db234a31e7` |
+| `custom_components/zigbee2mqtt_manager/translations/de.json` | `54e0e39e27ea1339e1b6c548aa1a1c819e85b07b655fc0730468cf0aa0ba197e` |
+| `custom_components/zigbee2mqtt_manager/translations/en.json` | `908406c27dc634be8e5032a2723f20d93a70e4e146dcc475b64a8af7686ebb0b` |
+| `custom_components/zigbee2mqtt_manager/translations/nl.json` | `8958ed4c0344c295b0111c963e945b869ff1fef07ce25b22b1b7406a4ed4fb99` |
+| `custom_components/zigbee2mqtt_manager/translations/fr.json` | `00d6d115422f47705000ecb7a1609c9f9508f1a7f89ce64cb63efc58918a5021` |
+| `custom_components/zigbee2mqtt_manager/translations/es.json` | `b0e716331073eda4032896aceb95883ae4befb72a345c6ef37d90020a539331f` |
+| `custom_components/zigbee2mqtt_manager/translations/sr.json` | `4ba3af6b2f2a2c18a58d37ea7fee88703891126248817eec9c58e897395ad742` |
+| `custom_components/zigbee2mqtt_manager/translations/ro.json` | `8106600448920acafa23c33d076049eae53cd647bab315d419742732d237f75d` |
+| `custom_components/zigbee2mqtt_manager/translations/it.json` | `1689fed6bd9d127f01e7e147dc76086592379d2f0bac4adcba1ffb4d301f1612` |
+| `custom_components/zigbee2mqtt_manager/translations/sr-Latn.json` | `5cc912f410e10eee2c32c669f642038e9444c744cdf6ee6707dffda4e2f73694` |
 | `hacs.json` | `8939982e245783f7a41fb7f76e3da661b7250b5cec9385085ab68f19cea5cfda` |
+
+## Confidentialité et retours
+
+Rien n'est envoyé sans clic. La coche montre d'abord ce qui est transmis (projet, version, fonction, version de Home Assistant) puis l'envoie à https://feedback.meinesmartewelt.de/. La fenêtre des problèmes, retours et souhaits ne charge la page de feedback.meinesmartewelt.de qu'après un clic ; ces informations figurent dans l'adresse. Aide individuelle : [mes tickets](https://meinesmartewelt.de/meine-tickets).
+
+## Meine smarte Welt
+
+Vous abonner soutient mon travail: [YouTube](https://www.youtube.com/@meinesmartewelt?sub_confirmation=1) · [Facebook](https://www.facebook.com/meinesmartewelt) · [Instagram](https://www.instagram.com/meinesmartewelt) · [TikTok](https://www.tiktok.com/@meinesmartewelt) · [GitHub](https://github.com/meine-smarte-welt) · [Blog](https://meinesmartewelt.de)
 
 ## Licence
 

@@ -1,10 +1,10 @@
-# SHA256 (Inhalt ab Zeile 2, d.h. dieser Datei ohne diese erste Zeile): 1d0805c12055579f8d612f3e40add763427a12a06b126fee698af4a30a0a4ce9
+# SHA256 (Inhalt ab Zeile 2, d.h. dieser Datei ohne diese erste Zeile): b84dab1dafb61fd53af4a3cb866705b8d2b20817e401a7b88a7c9e89040548ee
 """Konstanten für Zigbee2MQTT Manager."""
 
 from datetime import timedelta
 
 DOMAIN = "zigbee2mqtt_manager"
-VERSION = "1.4.1"
+VERSION = "1.6.3"
 
 CONF_BASE_TOPIC = "base_topic"
 CONF_LOW_BATTERY = "low_battery_threshold"
@@ -28,7 +28,6 @@ CONF_BROKER_USERNAME = "broker_username"
 CONF_BROKER_PASSWORD = "broker_password"
 CONF_BROKER_TLS = "broker_tls"
 DEFAULT_BROKER_PORT = 1883
-DEFAULT_EXPERIMENTAL = False
 
 DEFAULT_BASE_TOPIC = "zigbee2mqtt"
 DEFAULT_LOW_BATTERY = 20
@@ -84,6 +83,7 @@ MIN_Z2M_MAJOR = 2
 
 WS_SUBSCRIBE = f"{DOMAIN}/subscribe"
 WS_ACTION = f"{DOMAIN}/action"
+WS_IMAGES = f"{DOMAIN}/images"
 
 # Eigene Home-Assistant-Events (siehe README)
 EVENT_DEVICE_OFFLINE = f"{DOMAIN}_device_offline"
@@ -126,12 +126,17 @@ def clean_title(value: object, default: str, limit: int) -> str:
     text = "".join(c for c in str(value or "") if c.isprintable() and c not in "<>").strip()
     return text[:limit] if text else default
 
-# Experimentelle Funktionen (Stand 1.4.0): ungeprüft, standardmäßig ausgeblendet, jede mit eigenem Schalter
-# (Standard aus). Die Registry steht schlüsselgleich in der Karte (EXPERIMENTAL). Siehe EXPERIMENTELL.md.
+# Experimentelle Funktionen (noch nicht bestätigt): immer aktiv, in der Karte mit Badge. Die Registry steht
+# schlüsselgleich in der Karte (EXPERIMENTAL). Siehe EXPERIMENTELL.md.
 FEATURE_NUMERIC_EDIT = "expose_numeric_edit"
 FEATURE_LIST_COLUMNS = "list_columns"
-EXPERIMENTAL_FEATURES: tuple[dict[str, str], ...] = (
-    {"key": FEATURE_NUMERIC_EDIT, "since": "1.4.0", "icon": "mdi:numeric"},
-    {"key": FEATURE_LIST_COLUMNS, "since": "1.4.0", "icon": "mdi:view-column-outline"},
-)
+FEATURE_DEVICE_IMAGES = "device_images"
+FEATURE_STATISTICS = "statistics_tab"
+# Seit 1.6.2 sind alle Funktionen geprüft (Regel 0.12); neue Funktionen kommen wieder hier hinein.
+EXPERIMENTAL_FEATURES: tuple[dict[str, str], ...] = ()
 EXPERIMENTAL_KEYS: tuple[str, ...] = tuple(f["key"] for f in EXPERIMENTAL_FEATURES)
+# Früher experimentelle Schlüssel: die wirkungslose Aktion experimental_set_feature nimmt sie weiter an.
+LEGACY_FEATURE_KEYS: tuple[str, ...] = (
+    "expose_numeric_edit", "device_images", "list_columns", "statistics_tab",
+    "network_parents", "category_toggles", "notification_center", "external_broker",
+)
